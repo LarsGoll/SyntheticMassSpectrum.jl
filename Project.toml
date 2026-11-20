@@ -1,0 +1,7 @@
+name = "SyntheticMassSpectrum"
+uuid = "0950b2e0-c7f0-4ee1-a1a2-5180b59d8e2d"
+authors = ["Lars Goll lars.goll@student.uibk.ac.at"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.13.2"
